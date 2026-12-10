@@ -2,9 +2,9 @@
 
 ## 💫 About Me
 -  🔍 Passionate about crafting impactful web applications
-- 💻 Learning .NET MVC and building real-world applications
+- 💻  Building real world applications with .NET
 - 🌱 Passionate about web development and software engineering
-- 📫 Reach out to me on GitHub or LinkedIn — I'm just a message away!
+- 📫 Reach out to me on GitHub or LinkedIn I'm just a message away!
 - 📚 Continuously learning and always open to collaborating on open-source projects and building apps that solve real-world problems
   
 ## 🌐 Connect With Me
